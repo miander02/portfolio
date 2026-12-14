@@ -631,7 +631,15 @@ function pick(a){return a[Math.floor(Math.random()*a.length)]}
 function uniq(a){return [...new Set(a)]}
 function clamp(n,a,b){return Math.max(a,Math.min(b,n))}
 function escapeHtml(s){return String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#039;'}[m]))}
+let firstSpeechRequest=true;
+let spellingSpeechTimer;
+let voiceFallbackTimer;
+function cancelPendingSpeech(){
+  clearTimeout(spellingSpeechTimer);
+  clearTimeout(voiceFallbackTimer);
+}
 function showPage(id){
+  cancelPendingSpeech();
   stopTimer();
   $$('.page').forEach(p=>p.classList.remove('active'));
   $('#'+id).classList.add('active');
@@ -787,12 +795,14 @@ function speakNow(text,rate){
   speechSynthesis.speak(u);
 }
 function speak(text,rate=null){
+  cancelPendingSpeech();
+  firstSpeechRequest=false;
   if(!('speechSynthesis' in window)){alert('Speech is not available in this browser.');return}
   const targetRate=rate==null?(Number(state.voiceRate)||0.80):rate;
   if(speechSynthesis.getVoices().length){speakNow(text,targetRate);return}
   // Android/Chrome can populate voices just after page load. Give it a moment
   // before falling back to the browser's default voice.
-  setTimeout(()=>speakNow(text,targetRate),220);
+  voiceFallbackTimer=setTimeout(()=>speakNow(text,targetRate),220);
 }
 function speakWord(word,slow=false){
   speak(String(word),slow?0.55:null);
@@ -1616,7 +1626,8 @@ function renderSpellQuestion(){
   clearSpellFeedback();
   updateSpellTabs();
   renderTryWorkspace();
-  setTimeout(()=>speakWord(word),260);
+  cancelPendingSpeech();
+  spellingSpeechTimer=setTimeout(()=>speakWord(word),firstSpeechRequest?1000:260);
 }
 
 $('#speakWordBtn').addEventListener('click',()=>speakWord(currentSpellWord()));
