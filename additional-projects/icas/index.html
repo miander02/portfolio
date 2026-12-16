@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en-GB">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ICAS Graduate Recruitment Platform | Portfolio review</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f5f8;color:#21334a;font:16px/1.6 system-ui,sans-serif}main{max-width:960px;margin:auto;padding:42px 20px}h1{line-height:1.15}h2{margin-top:0}p{max-width:72ch}nav,.actions{display:flex;flex-wrap:wrap;gap:8px}section{background:white;border:1px solid #dce4eb;border-radius:12px;padding:24px;margin:18px 0}button{font:inherit;padding:7px 13px;border:1px solid #176e66;border-radius:6px;background:white;color:#176e66;cursor:pointer}button[aria-pressed=true],button[type=submit]{background:#176e66;color:white}label{display:block;margin:12px 0}input,textarea{display:block;width:min(100%,550px);padding:8px;font:inherit;border:1px solid #8292a1;border-radius:5px}.meta{color:#53677a}.notice{color:#176e66;font-weight:650}ul{padding-left:24px}
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.flow article{background:#f2f6f8;padding:16px;border-radius:8px}.flow article:last-child{background:#edf6f3}fieldset{border:1px solid #dce4eb;border-radius:8px;padding:14px}#candidate{border-radius:0;padding:24px;background:#fff;color:#202020;font:14px/1.5 Arial,sans-serif}
+.application-layout{display:grid;grid-template-columns:minmax(0, 2.4fr) minmax(175px, 1fr);gap:20px}
+#application fieldset{margin:0;border:0;border-radius:0;border-top:8px solid #444;background:#f4f4f4;padding:16px}
+#application legend{float:left;width:100%;font-size:19px;font-weight:bold;margin:0 0 14px}
+#application label{clear:both;display:grid;grid-template-columns:minmax(110px, 1fr) minmax(0, 2fr);align-items:start;gap:8px}
+#application input,#application textarea{border-radius:0;border:1px solid #b9b9b9;padding:4px 6px;background:#fff}
+#application .flow{clear:both;display:block}
+#application .actions{clear:both}
+#application .actions button,#application [type=submit],#save,#resume{background:#008746;color:#fff;border:1px solid #00733c;border-radius:0}
+.application-sections{background:#151515;color:white;align-self:start}
+.application-sections h3{margin:0;padding:10px;background:#008746;font-size:14px}
+.application-sections button{display:flex;justify-content:space-between;text-align:left;gap:8px;width:100%;border:0;border-bottom:1px solid #393939;border-radius:0;padding:9px 10px;background:transparent;color:white;font-size:13px}
+.application-sections button[aria-current=step]{background:#008746}
+.application-sections button:disabled{opacity:.6;cursor:default}
+.application-sections button span{color:#b7f6c9}
+.application-sections button:focus-visible{outline:2px solid #dfb139;outline-offset:-3px}
+@media(max-width:640px){.application-layout{grid-template-columns:1fr}.application-sections{grid-row:1}}
+body{visibility:hidden}.review-allowed body{visibility:visible}</style><meta name="robots" content="noindex, nofollow, noarchive"><script>(function(){var allowed=new URLSearchParams(location.search).get('key')==="aa41ebeb9715fd5b9d1771a649fe3fe3";if(allowed){document.documentElement.classList.add('review-allowed')}else{document.addEventListener('DOMContentLoaded',function(){document.title='Access link required';document.body.innerHTML='<main style="font:16px system-ui;max-width:520px;margin:15vh auto;padding:30px;color:#24364b"><h1>Access link required</h1><p>Please use the complete portfolio or project link supplied to you, including its access key.</p><p>If you do not have a review link, please request one from the person who shared this portfolio.</p></main>';document.documentElement.classList.add('review-allowed')})}})();</script>
+<main><a href="../?key=aa41ebeb9715fd5b9d1771a649fe3fe3">Back to additional career projects</a>
+<p class="meta">Brian Turner � Career Portfolio � Review copy</p>
+<h1>ICAS Graduate Recruitment Platform</h1>
+<p class="meta">Delivered by Zero-One Design Ltd</p>
+<p>We delivered a graduate recruitment platform for the Institute of Chartered Accountants of Scotland that let candidates apply for Chartered Accountancy training independently, in stages and remotely.</p>
+<nav aria-label="Case study sections">
+<button type="button" aria-controls="project" aria-pressed="true">Project Information</button>
+<button type="button" aria-controls="candidate" aria-pressed="false">Work through an application</button>
+<button type="button" aria-controls="employer" aria-pressed="false">Review the submission</button>
+<button type="button" aria-controls="discovery" aria-pressed="false">Design decisions</button>
+</nav>
+<section id="project">
+<h2>How the service changed</h2>
+<div class="flow">
+<article><h3>Before</h3><ol><li>Attend in person with a mentor.</li><li>Work through the application together.</li><li>Complete it during the appointment.</li></ol></article>
+<article><h3>After</h3><ol><li>Start the application remotely.</li><li>Complete sections independently and return to unfinished work.</li><li>Submit the completed application for employer review.</li></ol></article>
+</div>
+<p>Graduates previously had to attend in person and complete their application with a mentor. The rebuilt service gave them control over where and when they applied.</p>
+<h3>My role</h3>
+<p>I reviewed the existing workflow, defined the requirements and worked through alternative technical approaches and commercial estimates. I oversaw design, development, testing and implementation. Zero-One Design delivered the full project for ICAS.</p>
+</section>
+<section id="candidate" hidden>
+<h2>Work through an application</h2>
+<p class="meta">Interactive reconstruction with fictional data. Details of the screens and controls are illustrative.</p>
+
+<div class="application-layout"><div><p id="stage" class="meta" aria-live="polite"></p>
+<form id="application">
+<fieldset id="details"><legend>Personal details</legend>
+<label>Applicant name <input name="applicant" value="Alex Morgan" required></label>
+<button type="submit">Continue to education</button>
+</fieldset>
+<fieldset id="education"><legend>Education</legend>
+<div class="flow"><label>From <input name="schoolFrom" value="September, Year 1" required></label><label>To <input name="schoolTo" value="June, Year 2" required></label><label>School or college <input name="school" value="Example College" required></label><label>Subject <input name="subject" value="Mathematics" required></label><label>Level <input name="level" value="Higher" required></label><label>Grade <input name="grade" value="A" required></label></div>
+<div class="actions"><button type="button" id="educationBack">Back</button><button type="submit">Continue to degree</button></div>
+</fieldset>
+<fieldset id="degree" hidden><legend>Undergraduate degree</legend>
+<label>University <input name="university" value="Example University" required></label>
+<label>Degree type and subject <input name="qualification" value="BA (Hons) Business Management" required></label>
+<label>Subjects studied <textarea name="degreeSubjects" rows="3">Business finance and operations</textarea></label><div class="actions"><button type="button" id="degreeBack">Back</button><button type="submit">Next</button></div>
+</fieldset>
+<fieldset id="postgraduate" hidden><legend>Postgraduate degree</legend>
+<p>Complete this section if you have undertaken postgraduate study.</p>
+<label>University <input name="postgraduateUniversity"></label>
+<label>Course title <input name="postgraduateCourse"></label>
+<label>Level <input name="postgraduateLevel"></label>
+<label>Subjects studied <textarea name="postgraduateSubjects" rows="4"></textarea></label>
+<label>Overall result <input name="postgraduateResult"></label>
+<label>Dissertation or thesis title <input name="postgraduateThesis"></label>
+<div class="actions"><button type="button" id="postgraduateBack">Back</button><button type="submit">Next</button></div>
+</fieldset>
+<fieldset id="experience" hidden><legend>Work experience and competency</legend>
+<label>Tell us about a time you checked information for accuracy
+<textarea name="example" rows="4" required>I reviewed a student society budget, reconciled the totals and flagged two missing receipts.</textarea></label>
+<div class="actions"><button type="button" id="previous">Back</button><button type="submit">Review application</button></div>
+</fieldset>
+<fieldset id="review" hidden><legend>Review before submitting</legend>
+<p id="candidateReview"></p>
+<div class="actions"><button type="button" id="reviewBack">Back</button><button type="submit">Submit sample application</button></div>
+</fieldset>
+</form>
+<div class="actions" style="margin-top:12px"><button type="button" id="save">Save for later</button><button type="button" id="resume" hidden>Resume draft</button></div>
+<p class="notice" id="message" role="status"></p></div><aside class="application-sections"><h3>Application Sections</h3><div id="applicationSections"></div></aside></div>
+</section>
+<section id="employer" hidden>
+<h2>Review the submission</h2>
+<p class="meta">Interactive reconstruction with fictional data.</p>
+
+<details><summary id="applicationSummary">Review sample application � Alex Morgan</summary>
+<p id="employerQualification">BA (Hons) Business Management</p>
+<p id="employerExample">I reviewed a student society budget, reconciled the totals and flagged two missing receipts.</p>
+
+</details>
+</section>
+<section id="discovery" hidden>
+<h2>Design decisions</h2>
+<p>The original ICAS requirements recorded how training offices used the service before the redevelopment.</p>
+<ul><li><strong>41</strong> authorised training offices advertised vacancies.</li><li><strong>24</strong> used the existing application system.</li><li><strong>17</strong> directed candidates to external systems.</li></ul>
+<p>The existing service already had web screens. The candidate documentation shows how extensive the application was, covering education, employment, references and competency questions.</p>
+<h3>Focus employer review on the work people actually did</h3>
+<p>ICAS recorded that employers mainly accessed and printed applications, with some existing tools seeing little use. Its requirements called for a simpler way to access, print and email applications. Our proposals explored building a single application document from the information a candidate entered.</p>
+</section>
+</main>
+<script>
+const byId = id => document.getElementById(id);
+const form = byId('application');
+const steps = ['details', 'education', 'degree', 'postgraduate', 'experience', 'review'].map(byId);
+let step = 0;
+let draft;
+const completedSteps = new Set();
+const sectionNames = ['Personal details', 'Secondary/further education', 'Undergraduate degree', 'Postgraduate degree', 'Work experience and competency', 'Overview / Complete'];
+function renderApplicationSections() {
+  const menu = byId('applicationSections');
+  menu.replaceChildren();
+  sectionNames.forEach((name, index) => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.append(name);
+    button.disabled = Boolean(draft && form.hidden) || (index !== step && index > Math.max(0, ...completedSteps) + (completedSteps.size > 0 ? 1 : 0));
+    if (index === step) button.setAttribute('aria-current', 'step');
+    const status = document.createElement('span');
+    status.textContent = completedSteps.has(index) ? 'V' : '	';
+    status.setAttribute('aria-label', completedSteps.has(index) ? 'Complete' : 'Pending');
+    button.append(status);
+    button.onclick = () => showStep(index);
+    menu.append(button);
+  });
+}
+const controls = document.querySelectorAll('nav button');
+for (const control of controls) {
+  control.addEventListener('click', () => {
+    for (const tab of controls) {
+      const active = tab === control;
+      tab.setAttribute('aria-pressed', String(active));
+      byId(tab.getAttribute('aria-controls')).hidden = !active;
+    }
+  });
+}
+function showStep(index) {
+  step = index;
+  byId('stage').textContent = 'Step ' + (index + 1) + ' of ' + steps.length;
+  renderApplicationSections();
+  steps.forEach((panel, number) => {
+    panel.hidden = number !== index;
+    panel.disabled = number !== index;
+  });
+}
+showStep(0);
+byId('educationBack').onclick = () => showStep(0);
+byId('degreeBack').onclick = () => showStep(1);
+byId('postgraduateBack').onclick = () => showStep(2);
+byId('previous').onclick = () => showStep(3);
+byId('reviewBack').onclick = () => showStep(4);
+byId('save').onclick = () => {
+  draft = {step, applicant: form.elements.applicant.value, qualification: form.elements.qualification.value, example: form.elements.example.value};
+  form.hidden = true;
+  renderApplicationSections();
+  byId('save').hidden = true;
+  byId('resume').hidden = false;
+  byId('message').textContent = 'Draft saved for this walkthrough.';
+  byId('resume').focus();
+};
+byId('resume').onclick = () => {
+  form.elements.applicant.value = draft.applicant;
+  form.elements.qualification.value = draft.qualification;
+  form.elements.example.value = draft.example;
+  showStep(draft.step);
+  form.hidden = false;
+  byId('save').hidden = false;
+  byId('resume').hidden = true;
+  byId('message').textContent = 'Draft reopened where you left off.';
+  steps[step].querySelector('input, textarea, button').focus();
+};
+form.addEventListener('submit', event => {
+  event.preventDefault();
+  completedSteps.add(step);
+  if (step < steps.length - 1) {
+    showStep(step + 1);
+    byId('candidateReview').textContent = [form.elements.applicant.value, form.elements.qualification.value, form.elements.example.value].join(' � ');
+    return;
+  }
+  renderApplicationSections();
+  byId('employerQualification').textContent = form.elements.qualification.value;
+  byId('employerExample').textContent = form.elements.example.value;
+  byId('applicationSummary').textContent = 'Review submitted demo application � ' + form.elements.applicant.value;
+  byId('message').textContent = 'Sample submitted. Open Employer Portal to review it.';
+});
+</script>
+</html>
