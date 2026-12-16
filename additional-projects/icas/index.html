@@ -24,10 +24,10 @@
 @media(max-width:640px){.application-layout{grid-template-columns:1fr}.application-sections{grid-row:1}}
 body{visibility:hidden}.review-allowed body{visibility:visible}</style><meta name="robots" content="noindex, nofollow, noarchive"><script>(function(){var allowed=new URLSearchParams(location.search).get('key')==="aa41ebeb9715fd5b9d1771a649fe3fe3";if(allowed){document.documentElement.classList.add('review-allowed')}else{document.addEventListener('DOMContentLoaded',function(){document.title='Access link required';document.body.innerHTML='<main style="font:16px system-ui;max-width:520px;margin:15vh auto;padding:30px;color:#24364b"><h1>Access link required</h1><p>Please use the complete portfolio or project link supplied to you, including its access key.</p><p>If you do not have a review link, please request one from the person who shared this portfolio.</p></main>';document.documentElement.classList.add('review-allowed')})}})();</script>
 <main><a href="../?key=aa41ebeb9715fd5b9d1771a649fe3fe3">Back to additional career projects</a>
-<p class="meta">Brian Turner � Career Portfolio � Review copy</p>
+<p class="meta">Brian Turner | Career Portfolio</p>
 <h1>ICAS Graduate Recruitment Platform</h1>
 <p class="meta">Delivered by Zero-One Design Ltd</p>
-<p>We delivered a graduate recruitment platform for the Institute of Chartered Accountants of Scotland that let candidates apply for Chartered Accountancy training independently, in stages and remotely.</p>
+<p>ICAS graduates previously completed their training applications in person with a mentor. I led the redevelopment at Zero-One Design so candidates could work through the application online, save their progress and submit it independently. This example follows that process through to employer review.</p>
 <nav aria-label="Case study sections">
 <button type="button" aria-controls="project" aria-pressed="true">Project Information</button>
 <button type="button" aria-controls="candidate" aria-pressed="false">Work through an application</button>
@@ -90,7 +90,7 @@ body{visibility:hidden}.review-allowed body{visibility:visible}</style><meta nam
 <h2>Review the submission</h2>
 <p class="meta">Interactive reconstruction with fictional data.</p>
 
-<details><summary id="applicationSummary">Review sample application � Alex Morgan</summary>
+<details><summary id="applicationSummary">Review sample application | Alex Morgan</summary>
 <p id="employerQualification">BA (Hons) Business Management</p>
 <p id="employerExample">I reviewed a student society budget, reconciled the totals and flagged two missing receipts.</p>
 
@@ -180,13 +180,13 @@ form.addEventListener('submit', event => {
   completedSteps.add(step);
   if (step < steps.length - 1) {
     showStep(step + 1);
-    byId('candidateReview').textContent = [form.elements.applicant.value, form.elements.qualification.value, form.elements.example.value].join(' � ');
+    byId('candidateReview').textContent = [form.elements.applicant.value, form.elements.qualification.value, form.elements.example.value].join(' | ');
     return;
   }
   renderApplicationSections();
   byId('employerQualification').textContent = form.elements.qualification.value;
   byId('employerExample').textContent = form.elements.example.value;
-  byId('applicationSummary').textContent = 'Review submitted demo application � ' + form.elements.applicant.value;
+  byId('applicationSummary').textContent = 'Review submitted demo application | ' + form.elements.applicant.value;
   byId('message').textContent = 'Sample submitted. Open Employer Portal to review it.';
 });
 </script>
